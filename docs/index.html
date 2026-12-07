@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Binkygoči demo – install</title>
+<meta name="description" content="A virtual chicken for the LilyGO T-Display-S3 Touch. Install the free demo from your browser.">
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>
+  :root { --bg: #f6efe0; --card: #fffaf0; --ink: #3b2a18; --accent: #c0612b; --muted: #7a6a58; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { font-size: 2.1rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  img.shots { width: 100%; image-rendering: pixelated; border-radius: 10px; box-shadow: 0 4px 18px #0002; }
+  .card { background: var(--card); border-radius: 12px; padding: 22px 24px; margin: 24px 0; box-shadow: 0 2px 8px #0001; }
+  .card h2 { margin-top: 0; font-size: 1.3rem; }
+  esp-web-install-button button[slot="activate"] { background: var(--accent); color: #fff; border: 0; border-radius: 8px;
+    padding: 14px 28px; font-size: 1.1rem; font-weight: 600; cursor: pointer; }
+  .warn { color: #9b2c1a; }
+  ol li { margin: 4px 0; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 40px; }
+  .lang { float: right; font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <span class="lang"><a href="#cs">Česky ↓</a></span>
+  <h1>Binkygoči</h1>
+  <p class="sub">A virtual chicken for the LilyGO T-Display-S3 Touch · free demo</p>
+  <img class="shots" src="screens/overview.png" alt="Screens of the game: egg, yard, coop, care, island, games, shop and the end of the demo">
+
+  <div class="card">
+    <h2>Install</h2>
+    <ol>
+      <li>Use <b>Chrome or Edge</b> on a computer.</li>
+      <li>Connect the <b>LilyGO T-Display-S3 Touch</b> with a USB-C <b>data</b> cable.</li>
+      <li>Click the button and pick the port (usually <i>USB JTAG/serial debug unit</i>).</li>
+      <li>On a new board, allow <b>Erase device</b>. When you update the demo later, don't erase it: your chicken stays.</li>
+      <li>After the first start, <b>tap the clock</b> in the top bar and set the time.</li>
+    </ol>
+    <esp-web-install-button manifest="manifest.json">
+      <button slot="activate">Install the demo</button>
+      <span slot="unsupported" class="warn">Your browser can't do this. Please use Chrome or Edge on a computer.</span>
+      <span slot="not-allowed" class="warn">The page must be opened over HTTPS.</span>
+    </esp-web-install-button>
+    <p>Board not found? Hold <b>BOOT</b> (bottom button), press and release <b>RST</b> (side button), release BOOT and try again.</p>
+  </div>
+
+  <div class="card">
+    <h2>About the demo</h2>
+    <p>Raise a chicken from an egg: keep the egg warm, help the chick hatch, feed it, play with it and keep the coop
+      clean until it grows into a young hen. It lives in real time, sleeps at night and calls you when it needs you.
+      The demo ends there.</p>
+    <p><b>The full version</b> adds egg laying and new generations with genetics and a family tree, the broody hen
+      and her chicks, a farm and garden, five more games, Wi-Fi with live weather, visits between devices and more:
+      <a href="https://michalpour.gumroad.com/l/binkygoci">get the full version</a>.</p>
+    <p>Sound, battery, wiring and pinout: <a href="https://github.com/PouiCZ/binkygoci-demo/blob/main/docs/HARDWARE.md">hardware guide</a>.</p>
+  </div>
+
+  <div class="card" id="cs">
+    <h2>Česky</h2>
+    <p>Virtuální kuře pro LilyGO T-Display-S3 Touch, demo zdarma. V Chrome nebo Edge připoj desku datovým kabelem,
+      klikni na tlačítko výše a vyber port. Při první instalaci povol smazání zařízení. Po spuštění ťukni na hodiny
+      v horní liště a nastav čas. Jazyk přepneš v Nastavení → Language.
+      <a href="https://github.com/PouiCZ/binkygoci-demo/blob/main/README.cs.md">Návod česky</a>.</p>
+  </div>
+
+  <footer>© 2026 Michal Pour · free for personal, non-commercial use ·
+    “Tamagotchi” is a trademark of Bandai; this project is not affiliated with it.</footer>
+</main>
+</body>
+</html>

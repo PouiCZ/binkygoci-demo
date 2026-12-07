@@ -1,0 +1,30 @@
+Binkygoči demo
+Copyright (c) 2026 Michal Pour. All rights reserved.
+
+1. Firmware (the .bin files in this repository and its releases)
+
+   You may download, install and use the firmware free of charge for personal, non-commercial purposes,
+   and share it with others, but only unchanged, free of charge, and together with this licence.
+   You may not sell the firmware, pre-install it on devices you sell, modify it, decompile it or reverse
+   engineer it, except where the law allows this regardless of this licence.
+
+2. Screenshots, images and documentation
+
+   Licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0):
+   https://creativecommons.org/licenses/by-nc/4.0/
+
+3. No warranty
+
+   The firmware and documentation are provided "as is", without warranty of any kind. The author is not
+   liable for any damage arising from their use, including damage to the device or loss of data.
+
+4. Third-party components
+
+   The firmware includes the following open-source libraries under their own licences:
+   - Arduino core for ESP32 and ESP-IDF (Espressif Systems), Apache License 2.0 / LGPL 2.1
+   - LovyanGFX (lovyan03), FreeBSD (BSD 2-Clause) License
+   - SensorLib (Lewis He), MIT License
+   - QRCode (Richard Moore), MIT License
+   The licence texts are in THIRD-PARTY-NOTICES.md.
+
+"Tamagotchi" is a trademark of Bandai Co., Ltd. This project is not affiliated with or endorsed by Bandai.
