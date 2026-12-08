@@ -54,7 +54,7 @@ Download `binkygoci-demo-vX.Y.Z.bin` from [Releases](../../releases) and write i
 
 ```
 pip install esptool
-esptool.py --chip esp32s3 --baud 921600 write_flash 0x0 binkygoci-demo-v1.0.0.bin
+esptool.py --chip esp32s3 --baud 921600 write_flash 0x0 binkygoci-demo-v1.0.1.bin
 ```
 
 ## Controls

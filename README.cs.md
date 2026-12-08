@@ -42,7 +42,7 @@ Nebo z příkazové řádky:
 
 ```
 pip install esptool
-esptool.py --chip esp32s3 --baud 921600 write_flash 0x0 binkygoci-demo-v1.0.0.bin
+esptool.py --chip esp32s3 --baud 921600 write_flash 0x0 binkygoci-demo-v1.0.1.bin
 ```
 
 ## Ovládání
